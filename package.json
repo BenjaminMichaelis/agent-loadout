@@ -21,8 +21,8 @@
     "check:all": "npm run check && npm run lint:skills-ref && npm run lint:claude"
   },
   "devDependencies": {
-    "@microsoft/vally-cli": "0.21.0",
-    "@types/node": "^26.6.6",
+    "@microsoft/vally-cli": "0.22.0",
+    "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
     "markdownlint-cli2": "^0.24.2",
     "typescript": "^7.0.2",
